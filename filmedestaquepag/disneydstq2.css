@@ -1,0 +1,254 @@
+body{ 
+    background: #1A1D29;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header { 
+    background-color:#0D0F16;
+    display: flex;
+    justify-content: center;
+}
+
+header img { 
+    width: 15%;
+}
+
+header ul, li, a { 
+    display: flex;
+    flex-direction: row;
+    text-decoration: none;
+    color: white;
+    gap: 50px;
+}
+footer {
+    padding-top: 70px; 
+    padding-bottom: 70px; 
+    margin-top: 800px;
+    background: #0E0B14;
+    color: white;
+    font-size: 10px;
+  }
+  
+  footer img {
+    position: relative;
+    margin-top: 08px;
+    left: 50%;
+    width: 5%;
+    
+  }
+  
+  footer p {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  body {
+    background-image: url('/filmedestaquepag/background.jpg'); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+  }
+  
+  .detalhes ul, li {
+    display: flex;
+    flex-direction: row;
+    text-decoration: none;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  html, body {
+    /* height: 100%; */
+    margin: 0;
+  }
+  
+  .wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+  }
+  
+  .container {
+    flex: 1;
+  }
+
+  .luca  {
+    margin-top: 160px;
+    margin-left: 55px;
+    text-align: left;
+
+  }
+  .data {
+    font-size: 12px;
+    margin-top: 60px;
+    margin-left: 56px;
+    color: rgb(180, 179, 179);
+  }
+
+  .sumario p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-top: 50px;
+    margin-left: 56px;
+    color: white;
+    
+  }
+
+  .logo {
+    position: fixed;
+    margin-top: 12px;
+    margin-left: 20px;
+    top: 0;
+    left: 0;
+    
+}
+
+.perfil {
+    position: fixed;
+    margin-top: 12px;
+    margin-right: 20px;
+    top: 0;
+    right: 0;
+}
+
+.Menu {
+    margin-left: 120px;
+    margin-top: -29px;
+    
+}
+
+.icons-container {
+  display: flex;
+  justify-content: space-between; /* Distribui os elementos igualmente ao longo do contêiner */
+  margin-top: -180px;
+  margin-left: 56px;
+}
+
+.filmes {
+  margin-bottom: 10px; /* Adiciona margem 10px abaixo da lista de filmes */
+}
+
+.filmes {
+  margin-right: 10px; 
+  margin-top: 700px;
+  margin-left: 50px;
+}
+
+.filmes img {
+max-width: 300px; /* Define a largura máxima das imagens */
+max-height: 250px; /* Define a altura máxima das imagens */
+margin-right: 10px; /* Espaçamento entre as imagens */
+margin-top: 10px;
+border-radius: 10px
+
+}
+
+.botao {
+  display: flex;
+  margin-right: 40px;
+}
+
+.botoes {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 56px;
+  width: 80%;
+  max-width: 400px;
+}
+
+.botao {
+  padding: 10px 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  text-align: center;
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
+
+.botao:hover {
+  background-color: #000000;
+}
+
+.botao.play {
+  display: flex;
+  border: none;
+  background-color: #ffffff;
+  color: #000000;
+  margin-top: 150px;
+  margin-left: -417px;
+}
+
+.botao.trailer {
+  display: flex;
+  border: none;
+  background-color: #555555c4;
+  color: #fff;
+  margin-top: 150px;
+  margin-left: -485px;
+  margin-right: 10px;
+
+}
+
+.botao.mais {
+  display: flex;
+  align-items: flex-start;
+  background-color: #555555c4;
+  border: none;
+  color: #333;
+  width: 40px;
+  border-radius: 50%;
+  margin-top: 150px;  
+}
+
+.botao span {
+  display: block;
+}
+
+.sugestao {
+  display: flex;
+  margin-right: 20px;
+  margin-top: 120px;
+  justify-content: space-between;
+  color: white;
+
+}
+
+.nomes {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px auto;
+  width: 80%;
+  max-width: 400px;
+  margin-top: 110px;
+  margin-left: 30px;
+}
+
+.nome {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  color: #d6d6d6e8;
+}
+
+.nome:hover {
+  background-color: #c0c0c038;
+}
+
+.linha-divisoria {
+  border: none;
+  border-top: 3px solid #c0c0c071;
+  width: 92%;
+  max-width: 1500px;
+  margin: 10px auto;
+}
